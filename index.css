@@ -1,0 +1,40 @@
+table{
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    height: 100vh;
+    box-shadow: 1px 1px 10px red;
+     border: 0.3px solid black;
+
+}
+
+th{
+    background: blue;
+    font-weight: bolder;
+    font-size: 30px;
+
+}
+th:hover{
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+
+}
+tr:hover{
+    background-color: whitesmoke;
+}
+td{
+        border: 0.3px solid black;
+
+}
+
+caption{
+    font-size: 30px;
+    font-weight: bolder;
+    text-shadow: 1px 1px 10px red;
+}
+td:nth-of-type(2){
+    text-align: center;
+    color: red;
+}
+
